@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="emp1"
+          class="com.coforge.model.Employee"
+          autowire="byType">
+
+        <property name="id" value="54545454"/>
+        <property name="name" value="Arjun"/>
+
+    </bean>
+
+    <bean id="addr1"
+          class="com.coforge.model.Address">
+
+        <property name="addr_id" value="1"/>
+        <property name="location" value="gr noida"/>
+        <property name="city" value="noida"/>
+
+    </bean>
+
+</beans>
